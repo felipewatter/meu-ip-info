@@ -1,5 +1,10 @@
 # Histórico de alterações
 
+## 2.2.2 — 2026-12-03
+
+- Atualiza orientações de contribuição e sincroniza a versão do plugin com a main validada.
+- Sem alteração funcional ou de privacidade.
+
 ## 2.2.1 — 2026-11-07
 
 - Sincronização da versão do plugin com a tag e o pacote ZIP da release GitHub.
